@@ -82,7 +82,7 @@ def index():
             erro_mensagem = f"Erro geral: {e}"
     
     return render_template(
-        'cambio.html', 
+        'index.html', 
         moedas_disponiveis=MOEDAS_DE_ORIGEM,
         base_currency=base_currency,
         resultados=resultados, 
