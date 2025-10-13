@@ -1,5 +1,5 @@
-/* static/style.css */
 
+/* Estilos do Corpo da pagina principal*/
 body {
     font-family: 'Arial', sans-serif;
     background-color: #f4f4f9;
@@ -8,8 +8,9 @@ body {
     line-height: 1.6;
 }
 
+/* Visualização das 3 colunas */
 .container {
-    max-width: 650px; /* Aumentado para melhor visualização das 3 colunas */
+    max-width: 650px; 
     margin: 50px auto;
     background: #ffffff;
     padding: 35px;
@@ -51,6 +52,7 @@ label {
     color: #343a40;
 }
 
+/*ESTILIZACAO DO BOTAO DE INSERCAO DO UTILIZADOR*/
 input[type="number"], select {
     padding: 10px;
     border: 1px solid #ced4da;
@@ -99,10 +101,10 @@ button:hover {
     padding-bottom: 10px;
 }
 
-/* 🎯 MUDANÇA AQUI: Layout Grid para 3 colunas */
+/*Layout Grid de 3 colunas Nome | Valor | Taxa */
 .resultado-header {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr; /* Nome | Valor | Taxa */
+    grid-template-columns: 1.5fr 1fr 1fr; 
     font-weight: bold;
     color: #007bff;
     margin-bottom: 5px;
@@ -110,12 +112,13 @@ button:hover {
     border-bottom: 2px solid #007bff;
 }
 
+/* Alinha com o header */
 .moeda {
     font-weight: normal;
     font-size: 1.1em;
     padding: 8px 0;
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr; /* Alinha com o header */
+    grid-template-columns: 1.5fr 1fr 1fr;
     align-items: center;
     border-bottom: 1px dotted #bbd6f3;
 }
@@ -133,9 +136,10 @@ button:hover {
     text-align: right;
 }
 
+/* Pequeno padding para afastar da borda */
 .taxa {
     color: #343a40;
     font-size: 0.9em;
     text-align: right;
-    padding-right: 5px; /* Pequeno padding para afastar da borda */
+    padding-right: 5px;
 }

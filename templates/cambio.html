@@ -24,10 +24,10 @@
                 <input type="number" step="0.01" id="origem_value" name="origem_value" value="{{ valor_origem }}" required>
             </div>
             <div class="form-group">
-                <label for="base_currency">Converter A Partir de:</label>
-                <select id="base_currency" name="base_currency">
+                <label for="moeda_base">Converter A Partir de:</label>
+                <select id="moeda_base" name="moeda_base">
                     {% for moeda in moedas_disponiveis %}
-                        <option value="{{ moeda }}" {% if moeda == base_currency %} selected {% endif %}>
+                        <option value="{{ moeda }}" {% if moeda == moeda_base %} selected {% endif %}>
                             {{ moeda }}
                         </option>
                     {% endfor %}
@@ -39,12 +39,12 @@
 
         {% if resultados %}
             <div class="resultado">
-                <h2>Cotações de {{ base_currency }}:</h2>
+                <h2>Cotações de {{ moeda_base }}:</h2>
                 
                 <div class="resultado-header">
                     <span class="moeda-nome">Moeda</span>
-                    <span class="valor">Valor ({{ base_currency }})</span>
-                    <span class="taxa">Taxa (1 {{ base_currency }} = ...)</span>
+                    <span class="valor">Valor ({{ moeda_base }})</span>
+                    <span class="taxa">Taxa (1 {{ moeda_base }} = ...)</span>
                 </div>
 
                 {% for moeda, data in resultados.items() %}
